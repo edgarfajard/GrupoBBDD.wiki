@@ -7,6 +7,6 @@
 | Carolina Camerano| gringacamerano@gmail.com | gringacamerano   |
 | Edgar Ramon Fajardo| esgarfajardo5@gmail.com | edgarfajard     |
 |Sebastián Mauricio Bussolini| sebabusso@gmail.com | Sebabusso   |
-
+| Mateo García| teoheaken@gmail.com | teomacs                    |
 
                                                         
